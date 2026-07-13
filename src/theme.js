@@ -13,7 +13,7 @@ export const colors = {
   deleteBg: "#fdeaea",
   deleteText: "#c0392b",
   todo: { bg: "#f0e6ff", text: "#6b2fd6" },
-  inProgress: { bg: "#fff3d6", text: "#a36b00" },
+  inProgress: { bg: "#E3F2FD", text: "#0D47A1" },
   done: { bg: "#dcf6e3", text: "#1d8a4a" },
 };
 
