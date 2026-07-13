@@ -123,14 +123,14 @@ export default function HomeScreen() {
           }
           ListEmptyComponent={
             <View style={styles.emptyState}>
-              <Text style={styles.emptyEmoji}>✅</Text>
+              <Text style={styles.emptyEmoji}></Text>
               <Text style={styles.emptyTitle}>
                 {activeFilter === "All" ? "No tasks yet" : `No "${activeFilter}" tasks`}
               </Text>
               <Text style={styles.emptySubtitle}>
                 {activeFilter === "All"
-                  ? 'Tap "+ Add" to create your first task.'
-                  : "Switch filter or add a new task."}
+                  ? 'Tap "+ Add" to create task'
+                  : "Switch filter or add a new task"}
               </Text>
             </View>
           }
